@@ -2727,10 +2727,10 @@ find-up@^5.0.0:
     locate-path "^6.0.0"
     path-exists "^4.0.0"
 
-flag-icons@^7.6.0:
-  version "7.6.0"
-  resolved "https://registry.yarnpkg.com/flag-icons/-/flag-icons-7.6.0.tgz#79668a719f1ca591002ddda20dbe7e364bb96621"
-  integrity sha512-hir/PsXwr0EESyizKrXJzmkzpLIMf+1vlNKLqAfvdh+bsU94a7LYWTiubkHKqptGoCPzOUGcm6c4PfC9/BaGSQ==
+flag-icons@^7.9.0:
+  version "7.9.0"
+  resolved "https://registry.yarnpkg.com/flag-icons/-/flag-icons-7.9.0.tgz#adacc1c6bb170c230ef927e2fbd14db5a8b4e8b9"
+  integrity sha512-xI+DWCqwN7gDPcy9at1KzCOge0u3hIXKLEGmS81HYX62Vt5UCnIcp79OEWR+Y82ph8qdxags+llZfJPoEOuwRg==
 
 flat-cache@^6.1.23:
   version "6.1.23"
