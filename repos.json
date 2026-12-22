@@ -1,24 +1,13 @@
 [
   {
-    "id": 508846906,
-    "name": "md-fuse-py",
-    "language": "Python",
-    "html_url": "https://github.com/caiocampos/md-fuse-py",
+    "id": 402202135,
+    "name": "Zig-C-Random-Stuff",
+    "language": "C#",
+    "html_url": "https://github.com/caiocampos/Zig-C-Random-Stuff",
     "descriptions": {
-      "pt": "Programa em Python para montar arquivos markdown para diversas línguas. Para a versão em Rust acesse: https://github.com/caiocampos/md-fuse",
-      "en": "Python program to mount markdown files for several languages. For the version in Rust access: https://github.com/caiocampos/md-fuse",
-      "es": "Guión en Python para montar archivos markdown para varios idiomas. Para la versión en Rust visite: https://github.com/caiocampos/md-fuse"
-    }
-  },
-  {
-    "id": 129097852,
-    "name": "Random-Stuff",
-    "language": "Lua",
-    "html_url": "https://github.com/caiocampos/Random-Stuff",
-    "descriptions": {
-      "pt": "Projetos variados em Lua, Perl e outras linguagens",
-      "en": "Various projects in Lua, Perl and other languages",
-      "es": "Proyectos variados en Luna, Perl y otros lenguajes"
+      "pt": "Projetos variados em C, C++, C# e Zig",
+      "en": "Miscellaneous projects in C, C++, C# and Zig",
+      "es": "Proyectos variados en C, C++, C# y Zig"
     }
   },
   {
@@ -30,6 +19,17 @@
       "pt": "Lista de jogos desenvolvidos por Cachorro Anarquista que podem ser testados em navegador",
       "en": "List of games developed by Anarchist Dog that can be tested in browser",
       "es": "Lista de juegos desarrollados por Perro Anarquista que pueden ser probados en navegador"
+    }
+  },
+  {
+    "id": 904433725,
+    "name": "loan-app",
+    "language": "TypeScript",
+    "html_url": "https://github.com/caiocampos/loan-app",
+    "descriptions": {
+      "pt": "Aplicativo para registrar emprestimo de objetos ou dinheiro usando React Native (arquivado momentaneamente)",
+      "en": "Application to register loan of objects or money using React Native (momentarily archived)",
+      "es": "Aplicación para registrar emprestimos de objetos o dinero usando React Native (arquivado brevemente)"
     }
   }
 ]
